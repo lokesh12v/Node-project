@@ -1,0 +1,119 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Laptop"
+        },
+        {
+            "id": 2,
+            "name": "Mobile"
+        },
+        {
+            "id": 3,
+            "name": "Headphone"
+        }
+    ],
+    "variants": [
+        {
+            "variant_id": 1,
+            "variant_name": "8GB Ram",
+            "product_id": 1,
+            "product_name": "Laptop"
+        },
+        {
+            "variant_id": 2,
+            "variant_name": "16GB Ram",
+            "product_id": 1,
+            "product_name": "Laptop"
+        },
+        {
+            "variant_id": 3,
+            "variant_name": "64GB Ram",
+            "product_id": 1,
+            "product_name": "Laptop"
+        },
+        {
+            "variant_id": 1,
+            "variant_name": "2G",
+            "product_id": 2,
+            "product_name": "Mobile"
+        },
+        {
+            "variant_id": 2,
+            "variant_name": "4G",
+            "product_id": 2,
+            "product_name": "Mobile"
+        },
+        {
+            "variant_id": 3,
+            "variant_name": "5G",
+            "product_id": 2,
+            "product_name": "Mobile"
+        },
+        {
+            "variant_id": 1,
+            "variant_name": "Wired",
+            "product_id": 3,
+            "product_name": "Headphone"
+        },
+        {
+            "variant_id": 2,
+            "variant_name": "Bluetooth",
+            "product_id": 3,
+            "product_name": "Headphone"
+        },
+        {
+            "variant_id": 3,
+            "variant_name": "Neckband",
+            "product_id": 3,
+            "product_name": "Headphone"
+        }
+    ],
+    "inventory": [
+        {
+            "batch_code": "Lap01",
+            "product_id": 1,
+            "product_name": "Laptop",
+            "variant_id": 1,
+            "variant_name": "8GB Ram",
+            "price": 40000,
+            "quantity": 10
+        },
+        {
+            "batch_code": "Lap02",
+            "product_id": 1,
+            "product_name": "Laptop",
+            "variant_id": 1,
+            "variant_name": "8GB Ram",
+            "price": 40000,
+            "quantity": 5
+        },
+        {
+            "batch_code": "Lap1601",
+            "product_id": 1,
+            "product_name": "Laptop",
+            "variant_id": 2,
+            "variant_name": "16GB Ram",
+            "price": 50000,
+            "quantity": 15
+        },
+        {
+            "batch_code": "Mob2",
+            "product_id": 2,
+            "product_name": "Mobile",
+            "variant_id": 1,
+            "variant_name": "2G",
+            "price": 2000,
+            "quantity": 30
+        },
+        {
+            "batch_code": "Mob4",
+            "product_id": 2,
+            "product_name": "Mobile",
+            "variant_id": 2,
+            "variant_name": "4G",
+            "price": 10000,
+            "quantity": 10
+        }
+    ]
+}
